@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Service Suspended · Kai Funded</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: radial-gradient(circle at 20% 30%, #0a0c12, #010101);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Segoe UI', 'Inter', system-ui, 'SF Mono', 'Courier New', monospace;
+      padding: 2rem;
+    }
+
+    .seizure-container {
+      max-width: 860px;
+      width: 100%;
+      background: #0b0e17;
+      border: 1px solid rgba(255, 70, 85, 0.4);
+      border-radius: 2rem;
+      box-shadow: 0 25px 45px -12px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(220, 50, 70, 0.2) inset;
+      overflow: hidden;
+      transition: all 0.2s ease;
+    }
+
+    .seal-band {
+      background: repeating-linear-gradient(
+        45deg,
+        #b91c2c 0px,
+        #b91c2c 20px,
+        #1f1b2e 20px,
+        #1f1b2e 40px
+      );
+      height: 12px;
+    }
+
+    .seizure-header {
+      padding: 2rem 2rem 1rem 2rem;
+      text-align: center;
+      border-bottom: 2px solid rgba(220, 50, 70, 0.5);
+    }
+
+    .big-stamp {
+      font-size: 4.2rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      background: linear-gradient(135deg, #ff4d4d, #ff8080);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-shadow: 0 0 8px rgba(255, 60, 60, 0.4);
+      font-family: 'Impact', 'Segoe UI Black', 'Arial Black', sans-serif;
+    }
+
+    .seal-icon {
+      font-size: 3rem;
+      filter: drop-shadow(0 0 6px #b91c2c);
+      margin: 0.5rem 0;
+    }
+
+    .action-title {
+      font-size: 2.2rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      background: #11131e;
+      display: inline-block;
+      padding: 0.2rem 1.2rem;
+      border-radius: 80px;
+      letter-spacing: 3px;
+      color: #ffc7c7;
+      border: 1px solid #ff4d4d60;
+      backdrop-filter: blur(2px);
+      margin-top: 0.5rem;
+    }
+
+    .seizure-body {
+      padding: 2rem 2.2rem;
+      background: #0c0e16;
+    }
+
+    .official-message {
+      background: #03040a;
+      border-left: 6px solid #e03a3a;
+      padding: 1.5rem 1.8rem;
+      margin-bottom: 2rem;
+      border-radius: 1.2rem;
+      font-family: 'Courier New', 'Fira Code', monospace;
+    }
+
+    .notice-text {
+      color: #ececec;
+      font-size: 1.1rem;
+      line-height: 1.5;
+    }
+
+    .notice-text strong {
+      color: #ff7777;
+      font-weight: 700;
+      letter-spacing: -0.2px;
+    }
+
+    .code-block {
+      background: #00000066;
+      padding: 0.8rem;
+      border-radius: 14px;
+      margin-top: 1.2rem;
+      font-size: 0.85rem;
+      font-family: monospace;
+      color: #b0b3d6;
+      border: 1px dashed #ff5e5e40;
+    }
+
+    .seizure-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      margin: 2rem 0 1.5rem;
+    }
+
+    .grid-card {
+      flex: 1;
+      min-width: 180px;
+      background: #05070f;
+      border-radius: 1.2rem;
+      padding: 1rem 1.2rem;
+      border: 1px solid #2a2438;
+      transition: 0.1s linear;
+    }
+
+    .grid-card .label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #9f9fcf;
+      font-weight: 500;
+    }
+
+    .grid-card .value {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-top: 0.3rem;
+      color: #f2eefc;
+      word-break: break-word;
+    }
+
+    .grid-card .value small {
+      font-size: 0.7rem;
+      font-weight: normal;
+      color: #aaadff;
+    }
+
+    .brand-area {
+      margin-top: 2rem;
+      text-align: center;
+      border-top: 1px solid #20243b;
+      padding-top: 1.8rem;
+    }
+
+    .kai-logo {
+      font-size: 1.7rem;
+      font-weight: 800;
+      background: linear-gradient(125deg, #f0b27a, #ff6a6a);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      display: inline-block;
+      letter-spacing: 2px;
+    }
+
+    .kai-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: #00000055;
+      backdrop-filter: blur(4px);
+      padding: 0.5rem 1.5rem;
+      border-radius: 60px;
+      border: 0.5px solid #ff9780;
+      margin-top: 0.8rem;
+    }
+
+    .footer-note {
+      font-size: 0.7rem;
+      color: #6c6f96;
+      margin-top: 1.2rem;
+      font-family: monospace;
+    }
+
+    .action-reminder {
+      background: #1f1a2e;
+      border-radius: 1rem;
+      padding: 1rem 1.5rem;
+      margin-top: 1rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: #ffb7b7;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .pay-button {
+      background: #4a2a2a;
+      border: none;
+      padding: 0.5rem 1.1rem;
+      border-radius: 40px;
+      color: #ffcfcf;
+      font-weight: bold;
+      font-family: monospace;
+      font-size: 0.8rem;
+      letter-spacing: 1px;
+      cursor: default;
+      transition: 0.1s ease;
+      border: 1px solid #ff7e5e;
+      background: #2c1f2c;
+    }
+
+    .pay-button:hover {
+      background: #5a3535;
+      color: white;
+      box-shadow: 0 0 6px #ff7f7f40;
+    }
+
+    @media (max-width: 600px) {
+      .seizure-header {
+        padding: 1rem;
+      }
+      .big-stamp {
+        font-size: 2.5rem;
+      }
+      .action-title {
+        font-size: 1.3rem;
+        letter-spacing: 1px;
+      }
+      .seizure-body {
+        padding: 1.2rem;
+      }
+      .grid-card .value {
+        font-size: 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="seizure-container">
+  <div class="seal-band"></div>
+
+  <div class="seizure-header">
+    <div class="seal-icon">⚠️⛓️⚡</div>
+    <div class="big-stamp">SERVICE SEIZED</div>
+    <div class="action-title">SUSPENDED · DOMAIN LOCK</div>
+  </div>
+
+  <div class="seizure-body">
+    <div class="official-message">
+      <div class="notice-text">
+        <strong>🔒 NOTICE OF SERVICE SUSPENSION</strong><br><br>
+        This website, associated services, and hosted content have been <strong>immediately suspended</strong> due to <strong>non-payment</strong> of outstanding invoices.<br><br>
+        Under the authority of <strong>Kai Funded enforcement protocols</strong> – all assets, data containers, and digital access are currently frozen until settlement is received.<br><br>
+        <span style="color:#ff9f7a;">📌 Violation: Repeated failure to meet payment obligations · Terms of Service section 4 (payment & continuity).</span>
+      </div>
+      <div class="code-block">
+        [STATUS] 403 FORBIDDEN → ACCOUNT FLAGGED<br>
+        [REASON] unpaid_balance > 30 days · service_breach<br>
+        [ACTION] immediate revoke of access / DNS null route
+      </div>
+    </div>
+
+    <div class="seizure-grid">
+      <div class="grid-card">
+        <div class="label">seizure order</div>
+        <div class="value">#KF-<span id="caseRef">X7H2</span>-2026</div>
+      </div>
+      <div class="grid-card">
+        <div class="label">enforcing entity</div>
+        <div class="value">Kai Funded<br><small>recovery & compliance</small></div>
+      </div>
+      <div class="grid-card">
+        <div class="label">outstanding balance</div>
+        <div class="value">USD <span id="debtAmount">—</span><br><small>late fees accrued</small></div>
+      </div>
+      <div class="grid-card">
+        <div class="label">seizure timestamp</div>
+        <div class="value"><span id="seizeDate">—</span><br><small>UTC · irreversible until paid</small></div>
+      </div>
+    </div>
+
+    <div class="brand-area">
+      <div class="kai-badge">
+        <span style="font-size: 1.6rem;">⚡</span>
+        <span class="kai-logo">KAI FUNDED</span>
+        <span style="font-size: 1.6rem;">🛡️</span>
+      </div>
+      <div class="action-reminder">
+        <span>⛔ ACCESS BLOCKED · REACTIVATION REQUIRES FULL SETTLEMENT</span>
+        <span class="pay-button" id="restoreMockBtn">🔓 CONTACT BILLING</span>
+      </div>
+      <div class="footer-note">
+        KAI FUNDED ENFORCEMENT – This digital asset is restricted per terms of service §7. Unauthorized attempts to bypass seizure will be logged.<br>
+        *To restore service, outstanding invoices must be cleared. No automatic grace period.*
+      </div>
+    </div>
+  </div>
+  <div class="seal-band" style="background: repeating-linear-gradient(135deg, #1f1b2e 0px, #1f1b2e 20px, #b91c2c 20px, #b91c2c 40px);"></div>
+</div>
+
+<script>
+  (function() {
+    const caseRefs = ['A9F2', 'K7M4', 'RX11', 'QZ88', 'H3LP', 'X7H2', 'KFP0'];
+    const randomCase = caseRefs[Math.floor(Math.random() * caseRefs.length)];
+    document.getElementById('caseRef').innerText = randomCase;
+    
+    const balanceRaw = (Math.random() * (4750) + 250).toFixed(2);
+    const formattedBalance = new Intl.NumberFormat('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(balanceRaw);
+    document.getElementById('debtAmount').innerText = formattedBalance;
+    
+    const now = new Date();
+    const seizureStr = now.toUTCString().replace('GMT', 'UTC');
+    document.getElementById('seizeDate').innerText = seizureStr;
+    
+    const restoreBtn = document.getElementById('restoreMockBtn');
+    if (restoreBtn) {
+      restoreBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        const currentBalance = document.getElementById('debtAmount').innerText;
+        let tooltipDiv = document.createElement('div');
+        tooltipDiv.innerText = `❗ Payment required: $${currentBalance} USD. Contact billing@kaifunded.io to restore service.`;
+        tooltipDiv.style.position = 'fixed';
+        tooltipDiv.style.bottom = '20px';
+        tooltipDiv.style.left = '20px';
+        tooltipDiv.style.right = '20px';
+        tooltipDiv.style.maxWidth = '360px';
+        tooltipDiv.style.backgroundColor = '#1a0f15';
+        tooltipDiv.style.color = '#ffb5a7';
+        tooltipDiv.style.padding = '12px 18px';
+        tooltipDiv.style.borderRadius = '28px';
+        tooltipDiv.style.fontFamily = 'monospace';
+        tooltipDiv.style.fontSize = '0.75rem';
+        tooltipDiv.style.border = '1px solid #ff5e6e';
+        tooltipDiv.style.backdropFilter = 'blur(12px)';
+        tooltipDiv.style.zIndex = '9999';
+        tooltipDiv.style.boxShadow = '0 4px 18px black';
+        tooltipDiv.style.fontWeight = '500';
+        tooltipDiv.style.textAlign = 'center';
+        document.body.appendChild(tooltipDiv);
+        setTimeout(() => {
+          tooltipDiv.style.opacity = '0';
+          tooltipDiv.style.transition = 'opacity 0.4s';
+          setTimeout(() => tooltipDiv.remove(), 500);
+        }, 3200);
+      });
+    }
+
+    const meta = document.createElement('meta');
+    document.title = "Service Seized - Kai Funded";
+  })();
+</script>
+</body>
+</html>
