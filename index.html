@@ -12,358 +12,358 @@
     }
 
     body {
-      background: radial-gradient(circle at 20% 30%, #0a0c12, #010101);
+      background: #05070a;
       min-height: 100vh;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-family: 'Segoe UI', 'Inter', system-ui, 'SF Mono', 'Courier New', monospace;
+      font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Roboto', monospace;
       padding: 2rem;
     }
 
     .seizure-container {
-      max-width: 860px;
+      max-width: 880px;
       width: 100%;
-      background: #0b0e17;
-      border: 1px solid rgba(255, 70, 85, 0.4);
-      border-radius: 2rem;
-      box-shadow: 0 25px 45px -12px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(220, 50, 70, 0.2) inset;
-      overflow: hidden;
-      transition: all 0.2s ease;
+      background: #0a0c10;
+      border: 1px solid #2a2e3f;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255,255,255,0.02);
     }
 
-    .seal-band {
-      background: repeating-linear-gradient(
-        45deg,
-        #b91c2c 0px,
-        #b91c2c 20px,
-        #1f1b2e 20px,
-        #1f1b2e 40px
-      );
-      height: 12px;
+    .enforcement-stripe {
+      background: #8b1e2c;
+      height: 4px;
+      width: 100%;
     }
 
     .seizure-header {
-      padding: 2rem 2rem 1rem 2rem;
-      text-align: center;
-      border-bottom: 2px solid rgba(220, 50, 70, 0.5);
+      padding: 2.5rem 2.5rem 1.25rem 2.5rem;
+      text-align: left;
+      border-bottom: 1px solid #1f222c;
+    }
+
+    .seal-badge {
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 1.5px;
+      color: #9aa0b5;
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
     }
 
     .big-stamp {
-      font-size: 4.2rem;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      background: linear-gradient(135deg, #ff4d4d, #ff8080);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-      text-shadow: 0 0 8px rgba(255, 60, 60, 0.4);
-      font-family: 'Impact', 'Segoe UI Black', 'Arial Black', sans-serif;
-    }
-
-    .seal-icon {
       font-size: 3rem;
-      filter: drop-shadow(0 0 6px #b91c2c);
-      margin: 0.5rem 0;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      color: #e0e4f0;
+      font-family: 'Segoe UI', 'Inter', 'Arial', sans-serif;
+      line-height: 1.2;
+      margin-bottom: 0.5rem;
     }
 
     .action-title {
-      font-size: 2.2rem;
-      font-weight: 800;
+      font-size: 1rem;
+      font-weight: 500;
       text-transform: uppercase;
-      background: #11131e;
-      display: inline-block;
-      padding: 0.2rem 1.2rem;
-      border-radius: 80px;
-      letter-spacing: 3px;
-      color: #ffc7c7;
-      border: 1px solid #ff4d4d60;
-      backdrop-filter: blur(2px);
+      color: #7c829c;
+      letter-spacing: 2px;
+      border-left: 3px solid #9b2e3c;
+      padding-left: 0.75rem;
       margin-top: 0.5rem;
     }
 
     .seizure-body {
-      padding: 2rem 2.2rem;
-      background: #0c0e16;
+      padding: 2rem 2.5rem 2rem 2.5rem;
+      background: #0c0f15;
     }
 
     .official-message {
-      background: #03040a;
-      border-left: 6px solid #e03a3a;
-      padding: 1.5rem 1.8rem;
+      background: #06080e;
+      border-left: 4px solid #9b2e3c;
+      padding: 1.6rem 2rem;
       margin-bottom: 2rem;
-      border-radius: 1.2rem;
-      font-family: 'Courier New', 'Fira Code', monospace;
     }
 
     .notice-text {
-      color: #ececec;
-      font-size: 1.1rem;
+      color: #cfd4e6;
+      font-size: 1rem;
       line-height: 1.5;
+      font-family: 'Segoe UI', 'Inter', system-ui, sans-serif;
     }
 
     .notice-text strong {
-      color: #ff7777;
-      font-weight: 700;
+      color: #e0c3c7;
+      font-weight: 600;
       letter-spacing: -0.2px;
     }
 
-    .code-block {
-      background: #00000066;
-      padding: 0.8rem;
-      border-radius: 14px;
+    .legal-ref {
+      font-family: 'SF Mono', 'Courier New', monospace;
+      background: #00000040;
+      padding: 0.9rem 1rem;
       margin-top: 1.2rem;
-      font-size: 0.85rem;
-      font-family: monospace;
-      color: #b0b3d6;
-      border: 1px dashed #ff5e5e40;
+      font-size: 0.8rem;
+      color: #8f95b0;
+      border: 0.5px solid #262a38;
     }
 
-    .seizure-grid {
+    .info-panel {
+      margin: 2rem 0 1.5rem 0;
+      padding: 0;
+      border-top: 1px solid #1e212b;
+      border-bottom: 1px solid #1e212b;
+      background: transparent;
+    }
+
+    .info-row {
       display: flex;
+      justify-content: space-between;
+      align-items: baseline;
       flex-wrap: wrap;
-      gap: 1.2rem;
-      margin: 2rem 0 1.5rem;
+      padding: 0.85rem 0;
+      border-bottom: 1px solid #161a24;
     }
 
-    .grid-card {
-      flex: 1;
-      min-width: 180px;
-      background: #05070f;
-      border-radius: 1.2rem;
-      padding: 1rem 1.2rem;
-      border: 1px solid #2a2438;
-      transition: 0.1s linear;
+    .info-row:last-child {
+      border-bottom: none;
     }
 
-    .grid-card .label {
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 2px;
-      color: #9f9fcf;
-      font-weight: 500;
-    }
-
-    .grid-card .value {
-      font-size: 1.4rem;
-      font-weight: 700;
-      margin-top: 0.3rem;
-      color: #f2eefc;
-      word-break: break-word;
-    }
-
-    .grid-card .value small {
+    .info-label {
       font-size: 0.7rem;
-      font-weight: normal;
-      color: #aaadff;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-weight: 600;
+      color: #6f758f;
+    }
+
+    .info-value {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: #dbdfef;
+      font-family: 'SF Mono', monospace;
+      letter-spacing: -0.2px;
     }
 
     .brand-area {
       margin-top: 2rem;
-      text-align: center;
-      border-top: 1px solid #20243b;
-      padding-top: 1.8rem;
+      text-align: left;
+      border-top: 1px solid #1a1e28;
+      padding-top: 1.5rem;
     }
 
-    .kai-logo {
-      font-size: 1.7rem;
-      font-weight: 800;
-      background: linear-gradient(125deg, #f0b27a, #ff6a6a);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-      display: inline-block;
-      letter-spacing: 2px;
+    .kai-identity {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'Segoe UI', sans-serif;
     }
 
-    .kai-badge {
+    .kai-symbol {
+      width: 24px;
+      height: 24px;
+      background: #2a2e3f;
+      border-radius: 0;
       display: inline-flex;
       align-items: center;
-      gap: 12px;
-      background: #00000055;
-      backdrop-filter: blur(4px);
-      padding: 0.5rem 1.5rem;
-      border-radius: 60px;
-      border: 0.5px solid #ff9780;
-      margin-top: 0.8rem;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 12px;
+      color: #b3b9d4;
     }
 
-    .footer-note {
-      font-size: 0.7rem;
-      color: #6c6f96;
-      margin-top: 1.2rem;
-      font-family: monospace;
+    .kai-name {
+      font-weight: 600;
+      font-size: 1rem;
+      letter-spacing: 0.5px;
+      color: #d9deef;
     }
 
     .action-reminder {
-      background: #1f1a2e;
-      border-radius: 1rem;
-      padding: 1rem 1.5rem;
-      margin-top: 1rem;
-      font-size: 0.9rem;
-      font-weight: 500;
-      color: #ffb7b7;
+      background: #080b12;
+      border: 1px solid #252a38;
+      padding: 1.2rem 1.5rem;
+      margin-top: 1.2rem;
+      font-size: 0.85rem;
+      font-weight: 450;
+      color: #bbbfd4;
       display: flex;
       align-items: center;
       justify-content: space-between;
       flex-wrap: wrap;
-      gap: 12px;
+      gap: 16px;
     }
 
-    .pay-button {
-      background: #4a2a2a;
-      border: none;
-      padding: 0.5rem 1.1rem;
-      border-radius: 40px;
-      color: #ffcfcf;
-      font-weight: bold;
-      font-family: monospace;
-      font-size: 0.8rem;
+    .contact-button {
+      background: transparent;
+      border: 1px solid #5f5f8a;
+      padding: 0.5rem 1.25rem;
+      color: #e0e4f5;
+      font-weight: 500;
+      font-size: 0.75rem;
+      text-transform: uppercase;
       letter-spacing: 1px;
-      cursor: default;
-      transition: 0.1s ease;
-      border: 1px solid #ff7e5e;
-      background: #2c1f2c;
+      cursor: pointer;
+      transition: 0.15s ease;
+      font-family: 'Segoe UI', monospace;
     }
 
-    .pay-button:hover {
-      background: #5a3535;
+    .contact-button:hover {
+      background: #1a1d2b;
+      border-color: #8b7c9e;
       color: white;
-      box-shadow: 0 0 6px #ff7f7f40;
     }
 
-    @media (max-width: 600px) {
-      .seizure-header {
+    .footer-note {
+      font-size: 0.65rem;
+      color: #525873;
+      margin-top: 1.2rem;
+      font-family: 'SF Mono', monospace;
+      letter-spacing: -0.2px;
+      border-top: none;
+      text-align: left;
+    }
+
+    hr {
+      border: none;
+      height: 1px;
+      background: #1a1e28;
+      margin: 1rem 0;
+    }
+
+    .seizure-container, .official-message, .action-reminder, .contact-button {
+      border-radius: 0px;
+    }
+
+    @media (max-width: 640px) {
+      body {
         padding: 1rem;
       }
-      .big-stamp {
-        font-size: 2.5rem;
+      .seizure-header {
+        padding: 1.5rem 1.25rem;
       }
-      .action-title {
-        font-size: 1.3rem;
-        letter-spacing: 1px;
+      .big-stamp {
+        font-size: 2rem;
       }
       .seizure-body {
-        padding: 1.2rem;
+        padding: 1.5rem;
       }
-      .grid-card .value {
-        font-size: 1.1rem;
+      .info-row {
+        flex-direction: column;
+        gap: 0.25rem;
+      }
+      .action-reminder {
+        flex-direction: column;
+        align-items: flex-start;
       }
     }
   </style>
 </head>
 <body>
 <div class="seizure-container">
-  <div class="seal-band"></div>
+  <div class="enforcement-stripe"></div>
 
   <div class="seizure-header">
-    <div class="seal-icon">⚠️⛓️⚡</div>
+    <div class="seal-badge">OFFICIAL NOTIFICATION // ENFORCEMENT ACTION</div>
     <div class="big-stamp">SERVICE SEIZED</div>
-    <div class="action-title">SUSPENDED · DOMAIN LOCK</div>
+    <div class="action-title">IMMEDIATE SUSPENSION · ACCESS REVOKED</div>
   </div>
 
   <div class="seizure-body">
     <div class="official-message">
       <div class="notice-text">
-        <strong>🔒 NOTICE OF SERVICE SUSPENSION</strong><br><br>
-        This website, associated services, and hosted content have been <strong>immediately suspended</strong> due to <strong>non-payment</strong> of outstanding invoices.<br><br>
-        Under the authority of <strong>Kai Funded enforcement protocols</strong> – all assets, data containers, and digital access are currently frozen until settlement is received.<br><br>
-        <span style="color:#ff9f7a;">📌 Violation: Repeated failure to meet payment obligations · Terms of Service section 4 (payment & continuity).</span>
+        <strong>NOTICE OF TERMINATION OF SERVICE</strong><br><br>
+        This hosting environment, associated domains, and all digital assets have been <strong>suspended effective immediately</strong> due to breach of payment obligations under the Kai Funded Terms of Service.<br><br>
+        Pursuant to <strong>Kai Funded enforcement authority</strong>, all data containers, application access, and network resources are currently frozen. No data extraction or modification is permitted until the account is brought into compliance.<br><br>
+        <span style="color:#9dabcf; font-size:0.9rem;">Violation: Non-payment & failure to cure outstanding invoices. Terms of Service §4 (payment obligations), §7 (suspension rights).</span>
       </div>
-      <div class="code-block">
-        [STATUS] 403 FORBIDDEN → ACCOUNT FLAGGED<br>
-        [REASON] unpaid_balance > 30 days · service_breach<br>
-        [ACTION] immediate revoke of access / DNS null route
+      <div class="legal-ref">
+        [ERROR 403] ACCESS DENIED – ACCOUNT STATUS: BLOCKED<br>
+        [CODE] KF-ENF-2026 · Suspension effective from [TIMESTAMP]<br>
+        [REMEDY] Full settlement required before reinstatement review.
       </div>
     </div>
 
-    <div class="seizure-grid">
-      <div class="grid-card">
-        <div class="label">seizure order</div>
-        <div class="value">#KF-<span id="caseRef">X7H2</span>-2026</div>
+    <div class="info-panel">
+      <div class="info-row">
+        <span class="info-label">Enforcement entity</span>
+        <span class="info-value">Kai Funded · Recovery & Compliance Division</span>
       </div>
-      <div class="grid-card">
-        <div class="label">enforcing entity</div>
-        <div class="value">Kai Funded<br><small>recovery & compliance</small></div>
+      <div class="info-row">
+        <span class="info-label">Action date</span>
+        <span class="info-value" id="sealDate">— UTC</span>
       </div>
-      <div class="grid-card">
-        <div class="label">outstanding balance</div>
-        <div class="value">USD <span id="debtAmount">—</span><br><small>late fees accrued</small></div>
-      </div>
-      <div class="grid-card">
-        <div class="label">seizure timestamp</div>
-        <div class="value"><span id="seizeDate">—</span><br><small>UTC · irreversible until paid</small></div>
+      <div class="info-row">
+        <span class="info-label">Sanction reference</span>
+        <span class="info-value">KF-ENF-<span id="refCode">2026</span> · final notice</span>
       </div>
     </div>
 
     <div class="brand-area">
-      <div class="kai-badge">
-        <span style="font-size: 1.6rem;">⚡</span>
-        <span class="kai-logo">KAI FUNDED</span>
-        <span style="font-size: 1.6rem;">🛡️</span>
+      <div class="kai-identity">
+        <span class="kai-symbol">◼</span>
+        <span class="kai-name">KAI FUNDED · ENFORCEMENT DIVISION</span>
       </div>
       <div class="action-reminder">
-        <span>⛔ ACCESS BLOCKED · REACTIVATION REQUIRES FULL SETTLEMENT</span>
-        <span class="pay-button" id="restoreMockBtn">🔓 CONTACT BILLING</span>
+        <span>ACCESS BLOCKED · RESTORATION REQUIRES FINANCIAL SETTLEMENT</span>
+        <button class="contact-button" id="billingContact">CONTACT COMPLIANCE</button>
       </div>
       <div class="footer-note">
-        KAI FUNDED ENFORCEMENT – This digital asset is restricted per terms of service §7. Unauthorized attempts to bypass seizure will be logged.<br>
-        *To restore service, outstanding invoices must be cleared. No automatic grace period.*
+        This digital asset is restricted under Kai Funded Terms and Conditions §12 (remedies and collection). Unauthorized attempts to circumvent seizure will result in permanent data lock and additional enforcement measures.<br>
+        *To initiate resolution process, contact the billing department. No automatic reinstatement.*
       </div>
     </div>
   </div>
-  <div class="seal-band" style="background: repeating-linear-gradient(135deg, #1f1b2e 0px, #1f1b2e 20px, #b91c2c 20px, #b91c2c 40px);"></div>
+  <div class="enforcement-stripe" style="background: #3d1f26;"></div>
 </div>
 
 <script>
   (function() {
-    const caseRefs = ['A9F2', 'K7M4', 'RX11', 'QZ88', 'H3LP', 'X7H2', 'KFP0'];
-    const randomCase = caseRefs[Math.floor(Math.random() * caseRefs.length)];
-    document.getElementById('caseRef').innerText = randomCase;
-    
-    const balanceRaw = (Math.random() * (4750) + 250).toFixed(2);
-    const formattedBalance = new Intl.NumberFormat('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(balanceRaw);
-    document.getElementById('debtAmount').innerText = formattedBalance;
-    
     const now = new Date();
-    const seizureStr = now.toUTCString().replace('GMT', 'UTC');
-    document.getElementById('seizeDate').innerText = seizureStr;
-    
-    const restoreBtn = document.getElementById('restoreMockBtn');
-    if (restoreBtn) {
-      restoreBtn.addEventListener('click', (e) => {
+    const formattedDate = now.toUTCString().replace('GMT', 'UTC');
+    const dateSpan = document.getElementById('sealDate');
+    if (dateSpan) dateSpan.innerText = formattedDate;
+
+    const year = now.getUTCFullYear();
+    const month = String(now.getUTCMonth() + 1).padStart(2, '0');
+    const day = String(now.getUTCDate()).padStart(2, '0');
+    const shortRef = `${year}${month}${day}`;
+    const refSpan = document.getElementById('refCode');
+    if (refSpan) refSpan.innerText = shortRef;
+
+    const contactBtn = document.getElementById('billingContact');
+    if (contactBtn) {
+      contactBtn.addEventListener('click', (e) => {
         e.preventDefault();
-        const currentBalance = document.getElementById('debtAmount').innerText;
-        let tooltipDiv = document.createElement('div');
-        tooltipDiv.innerText = `❗ Payment required: $${currentBalance} USD. Contact thekaifunded@gmail.com to restore service.`;
-        tooltipDiv.style.position = 'fixed';
-        tooltipDiv.style.bottom = '20px';
-        tooltipDiv.style.left = '20px';
-        tooltipDiv.style.right = '20px';
-        tooltipDiv.style.maxWidth = '360px';
-        tooltipDiv.style.backgroundColor = '#1a0f15';
-        tooltipDiv.style.color = '#ffb5a7';
-        tooltipDiv.style.padding = '12px 18px';
-        tooltipDiv.style.borderRadius = '28px';
-        tooltipDiv.style.fontFamily = 'monospace';
-        tooltipDiv.style.fontSize = '0.75rem';
-        tooltipDiv.style.border = '1px solid #ff5e6e';
-        tooltipDiv.style.backdropFilter = 'blur(12px)';
-        tooltipDiv.style.zIndex = '9999';
-        tooltipDiv.style.boxShadow = '0 4px 18px black';
-        tooltipDiv.style.fontWeight = '500';
-        tooltipDiv.style.textAlign = 'center';
-        document.body.appendChild(tooltipDiv);
+        const notification = document.createElement('div');
+        notification.style.position = 'fixed';
+        notification.style.bottom = '24px';
+        notification.style.left = '24px';
+        notification.style.right = 'auto';
+        notification.style.maxWidth = '340px';
+        notification.style.backgroundColor = '#0c0f16';
+        notification.style.color = '#e2e6f5';
+        notification.style.padding = '12px 20px';
+        notification.style.fontFamily = "'Segoe UI', 'SF Mono', monospace";
+        notification.style.fontSize = '0.75rem';
+        notification.style.borderLeft = '3px solid #8b2c3a';
+        notification.style.boxShadow = '0 8px 20px rgba(0,0,0,0.5)';
+        notification.style.zIndex = '10000';
+        notification.style.letterSpacing = '0.2px';
+        notification.style.fontWeight = '450';
+        notification.style.borderRadius = '0px';
+        notification.innerText = 'Compliance contact: thekaifunded@gmail.com · Quote reference KF-ENF-' + shortRef + ' for case resolution.';
+        
+        document.body.appendChild(notification);
         setTimeout(() => {
-          tooltipDiv.style.opacity = '0';
-          tooltipDiv.style.transition = 'opacity 0.4s';
-          setTimeout(() => tooltipDiv.remove(), 500);
-        }, 3200);
+          notification.style.opacity = '0';
+          notification.style.transition = 'opacity 0.25s';
+          setTimeout(() => {
+            if (notification && notification.remove) notification.remove();
+          }, 300);
+        }, 4000);
       });
     }
 
-    const meta = document.createElement('meta');
-    document.title = "Service Seized - Kai Funded";
+    document.title = 'Service Seized · Kai Funded Enforcement';
   })();
 </script>
 </body>
